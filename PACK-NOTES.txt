@@ -36,4 +36,4 @@ Quick start for three.js / Unity / Godot / Blender: GLTFLoader + AnimationMixer 
 Unity (see Unity/README_Unity.txt), open Godot/ as a project in Godot 4.
 
 Want the other 40 characters (ninja, viking, king, vampire, clown, diver, ...) and all 30 clips? Get the full pack:
-"48 Rigged Characters + 30 Animations" by Popyca.
+"48 Rigged Characters + 30 Animations" by Vuena.
